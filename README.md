@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Malek Khadhraoui
 
-<!--
-**malek-khadhraoui/malek-khadhraoui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering & Information Systems Student  
+🔐 Data Science & Cybersecurity Enthusiast  
+🌍 Passionate about building secure, data-driven solutions
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **4Bees Platform** – Full-stack solution for apiculture transhumance, with AI recommendations, multi-role interfaces, and chatbot integration.  
+- **RSA Encryption/Decryption Tool** – Python-based cryptography project with GUI, modular design, and custom number theory implementations.  
+
+---
+
+## 📜 Certifications
+- Microsoft Certified: Azure AI Fundamentals  
+- GoMyCode Cyber Security Bootcamp  
+- CompTIA+ (April 2026)  
+
+---
+
+## 🛠️ Skills
+- **Languages**: Python, R, Java, JavaScript, HTML, CSS, C  
+- **Web Development**: Django, REST Framework, PostgreSQL, MySQL, Redis  
+- **Tools**: VSCode, Git Bash, PowerShell  
+- **Domains**: Distributed Systems, MapReduce, NoSQL, Probability & Statistics, Cryptography  
+
+---
+
+## 🏆 Achievements
+- 2nd Place & Public Vote Winner – StartCup Calabria (Italy, 2025)  
+- National Recognition – Prime Ministry of Tunisia (Innovation & Renewal, 2024)  
+- Winner – Limitl’ESS Challenge (2023)  
+- Top 5 – Tunisian-Algerian Forum (2024)  
+
+---
+
+## 📊 GitHub Stats
+![Malek's GitHub stats](https://github-readme-stats.vercel.app/api?username=malekkhadhraoui&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malekkhadhraoui&layout=compact&theme=radical)
+
+---
+
+## 📫 Connect
+- Email: malekkhadhraoui.work@gmail.com  
+- LinkedIn: [Malek Khadhraoui](https://www.linkedin.com/in/malekkhadhraoui)  
