@@ -1,8 +1,7 @@
 # 👋 Hi, I'm Malek Khadhraoui
 
 🎓 Software Engineering & Information Systems Student  
-🔐 Data Science & Cybersecurity Enthusiast  
-🌍 Passionate about building secure, data-driven solutions
+🔐 Data Science Master Degree student & Cybersecurity Entry-Level  
 
 ---
 
@@ -14,7 +13,7 @@
 
 ## 📜 Certifications
 - Microsoft Certified: Azure AI Fundamentals  
-- GoMyCode Cyber Security Bootcamp  
+- GoMyCode Cyber Security Bootcamp  (April 2026)
 - CompTIA+ (April 2026)  
 
 ---
@@ -28,9 +27,9 @@
 ---
 
 ## 🏆 Achievements
-- 2nd Place & Public Vote Winner – StartCup Calabria (Italy, 2025)  
+- 2nd Place & Public Vote Winner (4Bees Project)– StartCup Calabria (Italy, 2025)  
 - National Recognition – Prime Ministry of Tunisia (Innovation & Renewal, 2024)  
-- Winner – Limitl’ESS Challenge (2023)  
+- Winner – Enactu Tunisia Limitl’ESS Challenge (2023)  
 - Top 5 – Tunisian-Algerian Forum (2024)  
 
 ---
